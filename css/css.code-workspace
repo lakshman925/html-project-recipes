@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../images"
+		},
+		{
+			"path": "../js"
+		},
+		{
+			"path": "../pages"
+		},
+		{
+			"path": "../recipes"
+		},
+		{
+			"path": "../videos"
+		}
+	]
+}
